@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo-list</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <main>
+    <div class="header">
+    <div>
+        <h1>✓ Task Flow</h1>
+        <p>Manage your daily tasks efficiently</p>
+    </div>
+
+    <div class="button-container">
+        <button id="light">☀️</button>
+        <button id="dark">🌙</button>
+    </div>
+</div>
+         <div class="input-task">
+           <input id="taskInput" type= "text" placeholder="Add a new task....">
+           <button id="addTask">Add Task</button>
+         </div>
+          <div class="search-box">
+
+           <input  id="searchInput" type="text" placeholder=" Search tasks🔍...">
+           <button id="search"> Search</button>
+
+           <div class="btns">
+
+           <button class="Alltasks">📋All Tasks</button>
+           <button class="pending">⏳Pending </button>
+            <button class="completed">✓ Completed</button>
+            <button class="clear">Clear All</button>
+
+
+           </div>
+
+          </div>
+          <ul id="tasklists">
+
+          </ul>
+        </main>
+        
+      <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:5px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.header h1,
+.header p{
+    text-align: center;
+}
+
+.button-container{
+     display: flex;
+     gap: 10px;
+     align-items: flex-end;
+     margin-left: auto;
+     color:red;
+     
+}
+
+
+body{
+    margin: 0;
+     padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color:lightblue;
+}
+
+.Alltasks{
+    background-color:crimson;
+}
+
+.pending{
+    background-color: blueviolet;
+}
+
+.completed{
+    background-color:green;
+}
+
+.clear{
+    background-color: deeppink;
+}
+
+main{
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.input-task{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-right: 75px;
+}
+
+#addTask{
+    background-color:saddlebrown;
+}
+
+#search{
+    background-color: darkslategray;
+}
