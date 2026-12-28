@@ -1,0 +1,42 @@
+*{
+    background-color:khaki;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+}
+
+.header{
+    text-align: center;
+}
+
+#studentform{
+    text-align: center;
+    background-color: whitesmoke;
+    padding:50px;
+    margin:auto;
+    border-radius: 25px;
+    box-shadow:black;
+
+}
+
+.submit{
+    background-color: darkgreen;
+    padding: 10px;
+    border-radius: 25px;
+    color:white;
+    border: none;
+    cursor:pointer;
+}
+
+.submit:hover{
+    color: darkred;
+    background-color: brown;
+}
+
+#studentlist{
+    background-color: wheat;
+    padding:100px;
+    border-radius: 25px;
+    margin-top: 20px;
+    width:auto;
+    margin-left: auto,auto,auto,auto;
+}
